@@ -1,4 +1,4 @@
-# Create SD Card Steps
+
 
 ## 1. Preparing the SD Card
 

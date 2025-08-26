@@ -62,8 +62,72 @@ w 	        - [This writes the partition table to the media and fdisk exits.]
 >[!Important] 
 After creating the partitions, remove the SD card from your computer and reinsert it to verify that the partitions were created successfully. Then, follow the steps below to copy the images.
 
+
   
+## **1.2 Copying the Kernel image and DTB file**
+>For keeping DTB and Kernel image we need a fat partition Format partition 1 on the card as VFAT with this command:
+
+```bash 
+sudo mkfs.vfat -n "boot" /dev/sdx1
+```
+>Mount the formatted partition with this command:
+
+```bash
+mkdir mountpoint
+```
+```bash 
+sudo mount /dev/sdx1 mountpoint
+```
+>Copy the zImage and *.dtb files to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. Unmount the partition with this command:
+```bash 
+sudo umount mountpoint
+```
 
 
+## **1.3 Copying the root file system (rootfs)**
 
+>The file system format ext3 or ext4 is a good option for the removable media due to the built-in journaling
+```bash
+sudo mkfs.ext3 -L "rootfs" /dev/sdx2
+```
+OR
+```bash
+sudo mkfs.ext4 -L "rootfs" /dev/sdx2
+```
+>Copy the target file system to the partition:
+```bash
+mkdir /home/user/mountpoint
+```
+```bash
+sudo mount /dev/sdx2 /home/user/mountpoint
+```
+>Extract a rootfs package to a directory: for example, extract calixto-image-minimal-imx93-calixto-versa_1gb.rootfs-20250201124256.tar.zst to /home/user/rootfs:
+```bash
+ cd /home/user/rootfs
+```
+```bash
+ tar xvf calixto-image-minimal-imx93-calixto-versa_1gb.rootfs-20250201124256.tar.zst
+```
+>The rootfs directory needs to be created manually. Assume that the root file system files are located in /home/user/rootfs as in the previous step:
+
+```bash
+cd /home/user/rootfs
+```
+```bash
+sudo cp -a * /home/user/mountpoint
+```
+```bash
+sudo umount /home/user/mountpoint
+```
+```bash
+sync
+```
+>[!Note]
+Copying the file system takes several minutes depending on the size of your rootfs.
+
+## **1.4 Copying a bootloader image:**
+>Execute the following command to copy the U-Boot image to the SD/MMC card.
+```bash
+ sudo dd if=<U-Boot image> of=/dev/sdx bs=1k seek=32 conv=fsync
+```
 

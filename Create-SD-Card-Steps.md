@@ -75,12 +75,30 @@ sudo mkfs.vfat -n "boot" /dev/sdx1
 >Mount the formatted partition with this command:
 
 ```bash
+cd
+```
+
+```bash
 mkdir mountpoint
 ```
 ```bash 
 sudo mount /dev/sdx1 mountpoint
 ```
->Copy the Image and *.dtb files to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. Unmount the partition with this command:
+
+| Target-Image| Target |
+|----------|----------|
+| imx93-versa_1GB   |IMX93 VERSA-SOM, 1GB RAM  |
+| imx93-versa_2GB   |IMX93 VERSA-SOM, 2GB RAM  |
+
+ 
+>Copy the Image and *.dtb files in the _Target-Image_ folder to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. 
+```bash
+cd 
+
+
+
+
+>Unmount the partition with this command:
 ```bash 
 sudo umount mountpoint
 ```

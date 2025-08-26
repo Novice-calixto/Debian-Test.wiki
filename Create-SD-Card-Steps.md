@@ -131,7 +131,7 @@ sudo mount /dev/sdx2 /home/user/mountpoint
 ```
 
 >[!important]
-Download debian rootfs from the link given below:
+>**Download the required Debian Filesystem**
 ```bash
 <LINK OF THE DRIVER>
 ```

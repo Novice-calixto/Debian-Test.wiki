@@ -130,7 +130,7 @@ mkdir /home/user/mountpoint
 sudo mount /dev/sdx2 /home/user/mountpoint
 ```
 
->[important]
+>[!important]
 Download debian rootfs from the link given below:
 ```bash
 <LINK OF THE DRIVER>

@@ -98,7 +98,7 @@ cp Debian-Test/{Target-Image}/Image /media/user/boot
 ```
 
 ```bash
-cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /media/user/boot
+cp Debian-Test/{Target-Image}/imx93-calixto-versa*.dtb /media/user/boot
 ```
 >Unmount the partition with this command:
 ```bash 

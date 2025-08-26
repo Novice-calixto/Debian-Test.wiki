@@ -92,11 +92,11 @@ sudo mount /dev/sdx1 mountpoint
 
 >Go to created directory _calixto_workdir_  and give the below commands in there.
 ```bash
-cp Debian-Test/{Target-Image}/Image /home/{user}/mountpoint
+cp Debian-Test/{Target-Image}/Image /home/user/mountpoint
 ```
 
 ```bash
-cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /home/{user}/mountpoint
+cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /home/user/mountpoint
 ```
 
 
@@ -142,7 +142,7 @@ The rootfs directory needs to be created manually.
 ```bash
 cd
 
-mkdir /home/{user}/rootfs
+mkdir /home/user/rootfs
 ```
 
 >Copy the downloaded debian.tar file to the rootfs folder
@@ -151,7 +151,7 @@ mkdir /home/{user}/rootfs
 ```
 
 ```bash
-cp /home/user/Downloads/{debain.tar} .
+cp /home/user/Downloads/debain.tar .
 ```
 
 
@@ -159,7 +159,7 @@ cp /home/user/Downloads/{debain.tar} .
 >Extract the Debian.tar package to this rootfs directory itself
 
 ```bash
-tar xvf Debian.tar
+tar xvf debian.tar
 ```
 
 ```bash

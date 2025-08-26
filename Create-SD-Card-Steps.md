@@ -74,9 +74,6 @@ sudo mkfs.vfat -n "boot" /dev/sdx1
 ```
 >Mount the formatted partition with this command:
 
-```bash
-cd
-```
 
 ```bash
 mkdir mountpoint
@@ -96,7 +93,9 @@ sudo mount /dev/sdx1 mountpoint
 >Go to created directory _calixto_workdir_ .
 ```bash
 cp Debian-Test/{Target-Image}/Image /home/{user}/mountpoint
+```
 
+```bash
 cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /home/{user}/mountpoint
 ```
 
@@ -130,18 +129,38 @@ mkdir /home/user/mountpoint
 ```bash
 sudo mount /dev/sdx2 /home/user/mountpoint
 ```
->Extract a rootfs package to a directory: for example, extract calixto-image-minimal-imx93-calixto-versa_1gb.rootfs-20250201124256.tar.zst to /home/user/rootfs:
+
+>Download debian rootfs from the link given below:
+```bash
+<LINK OF THE DRIVER>
+```
+
+>[!Note]
+The rootfs directory needs to be created manually.
+
+```bash
+cd
+
+mkdir /home/{user}/rootfs
+```
+
+>Copy the downloaded debian.tar file to the rootfs folder
 ```bash
  cd /home/user/rootfs
 ```
-```bash
- tar xvf calixto-image-minimal-imx93-calixto-versa_1gb.rootfs-20250201124256.tar.zst
-```
->The rootfs directory needs to be created manually. Assume that the root file system files are located in /home/user/rootfs as in the previous step:
 
 ```bash
-cd /home/user/rootfs
+cp /home/user/Downloads/{debain.tar} .
 ```
+
+
+
+>Extract the Debian.tar package to this rootfs directory itself
+
+```bash
+tar xvf Debian.tar
+```
+
 ```bash
 sudo cp -a * /home/user/mountpoint
 ```
@@ -162,7 +181,11 @@ Copying the file system takes several minutes depending on the size of your root
 
 ## **1.4 Copying a bootloader image**
 >Execute the following command to copy the U-Boot image to the SD/MMC card.
+>Go to created directory _calixto_workdir_ .
 ```bash
- sudo dd if=<U-Boot image> of=/dev/sdx bs=1k seek=32 conv=fsync
+cd Debian-Test/{Target-Image}
+```
+```bash
+ sudo dd if=imx-boot-imx93-calixto-versa_1gb-sd.bin-flash_singleboot of=/dev/sdx bs=1k seek=32 conv=fsync
 ```
 

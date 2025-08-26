@@ -98,7 +98,7 @@ cp Debian-Test/{Target-Image}/Image /media/user/boot
 ```
 
 ```bash
-cp Debian-Test/{Target-Image}/imx93-calixto-versa*.dtb /media/user/boot
+cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /media/user/boot
 ```
 >Unmount the partition with this command:
 ```bash 
@@ -145,6 +145,10 @@ Copying the file system takes several minutes depending on the size of your root
 ```bash
 cd Debian-Test/{Target-Image}
 ```
+>[!Note]
+>For U-Boot, the target images may have different bootloader names.  
+> Always check the exact bootloader file name for your target image and use that name in the bootloader command.
+
 ```bash
  sudo dd if=imx-boot-imx93-calixto-versa_1gb-sd.bin-flash_singleboot of=/dev/sdx bs=1k seek=32 conv=fsync
 ```

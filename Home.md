@@ -80,7 +80,7 @@ mkdir mountpoint
 ```bash 
 sudo mount /dev/sdx1 mountpoint
 ```
->Copy the zImage and *.dtb files to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. Unmount the partition with this command:
+>Copy the Image and *.dtb files to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. Unmount the partition with this command:
 ```bash 
 sudo umount mountpoint
 ```

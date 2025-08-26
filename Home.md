@@ -63,6 +63,8 @@ w 	        - [This writes the partition table to the media and fdisk exits.]
 After creating the partitions, remove the SD card from your computer and reinsert it to verify that the partitions were created successfully. Then, follow the steps below to copy the images.
 
 
+
+
   
 ## **1.2 Copying the Kernel image and DTB file**
 >For keeping DTB and Kernel image we need a fat partition Format partition 1 on the card as VFAT with this command:
@@ -82,6 +84,8 @@ sudo mount /dev/sdx1 mountpoint
 ```bash 
 sudo umount mountpoint
 ```
+
+
 
 
 ## **1.3 Copying the root file system (rootfs)**
@@ -125,7 +129,13 @@ sync
 >[!Note]
 Copying the file system takes several minutes depending on the size of your rootfs.
 
-## **1.4 Copying a bootloader image:**
+
+
+
+
+
+
+## **1.4 Copying a bootloader image**
 >Execute the following command to copy the U-Boot image to the SD/MMC card.
 ```bash
  sudo dd if=<U-Boot image> of=/dev/sdx bs=1k seek=32 conv=fsync

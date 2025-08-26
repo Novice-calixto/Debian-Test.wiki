@@ -17,5 +17,5 @@ cd Debian-Test
 
 
 
->Download the required Debian Filesystem
+>Follow the below link for SD Card setup
 

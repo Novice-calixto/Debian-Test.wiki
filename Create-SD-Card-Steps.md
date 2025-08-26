@@ -90,7 +90,7 @@ After creating the partitions, remove the SD card from your computer and reinser
 | imx93-versa_2GB   |IMX93 VERSA-SOM, 2GB RAM  |
 
  
->Copy the Image and *.dtb files in the _Target-Image_ folder to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. 
+>Copy the Image and *.dtb files in the _Target-Image_ folder to the _boot_ partition of SD card by using cp command. The device tree names should match the one used by the variable specified by U-Boot. 
 
 >Go to created directory _calixto_workdir_  and give the below commands in there.
 ```bash
@@ -115,7 +115,7 @@ sudo umount /media/user/boot
 <LINK OF THE DRIVE>
 ```
 
->Extract the Debian.tar package and copies them into the mounted root filesystem
+>Extract the Debian.tar package and copies them into the mounted root filesystem of SD Card
 
 
 ```bash

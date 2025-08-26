@@ -20,5 +20,5 @@ cd Debian-Test
 >Follow the below link for SD Card setup
 
 
-[Next: Build Setup](./Build-Setup)
+>[!Next: Create SD Card Steps](./Create SD Card Steps)
 

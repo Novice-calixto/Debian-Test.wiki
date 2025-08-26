@@ -92,8 +92,15 @@ sudo mount /dev/sdx1 mountpoint
 
  
 >Copy the Image and *.dtb files in the _Target-Image_ folder to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. 
+
+>Go to created directory _calixto_workdir_ .
 ```bash
-cd 
+cp Debian-Test/{Target-Image}/Image /home/{user}/mountpoint
+
+cp Debian-Test/{Target-Image}/imx93-calixto-versa.dtb /home/{user}/mountpoint
+```
+
+
 
 
 

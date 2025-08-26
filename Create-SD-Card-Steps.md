@@ -90,7 +90,7 @@ sudo mount /dev/sdx1 mountpoint
  
 >Copy the Image and *.dtb files in the _Target-Image_ folder to the mountpoint by using cp command. The device tree names should match the one used by the variable specified by U-Boot. 
 
->Go to created directory _calixto_workdir_ .
+>Go to created directory _calixto_workdir_  and give the below commands in there.
 ```bash
 cp Debian-Test/{Target-Image}/Image /home/{user}/mountpoint
 ```
@@ -130,7 +130,8 @@ mkdir /home/user/mountpoint
 sudo mount /dev/sdx2 /home/user/mountpoint
 ```
 
->Download debian rootfs from the link given below:
+>[important]
+Download debian rootfs from the link given below:
 ```bash
 <LINK OF THE DRIVER>
 ```
@@ -181,7 +182,8 @@ Copying the file system takes several minutes depending on the size of your root
 
 ## **1.4 Copying a bootloader image**
 >Execute the following command to copy the U-Boot image to the SD/MMC card.
->Go to created directory _calixto_workdir_ .
+
+>Go to previously created directory _calixto_workdir_ .
 ```bash
 cd Debian-Test/{Target-Image}
 ```

@@ -21,7 +21,6 @@ cd Debian-Test
 >Follow the below link for SD Card setup
 
 
-[Next: 1. Create SD Card Steps](./1.-Create-SD-Card-Steps)
 
 # 2. Create SD Card Steps
 
@@ -194,7 +193,6 @@ cd Debian-Test/{Target-Image}
  sudo dd if=imx-boot-imx93-calixto-versa_1gb-sd.bin-flash_singleboot of=/dev/sdx bs=1k seek=32 conv=fsync
 ```
 
-[Next: 2. Board power-up and Booting](./2.-Board-power-up-and-Booting)
 
 
 
@@ -205,3 +203,6 @@ Login Details
 | username | password |
 |----------|----------|
 | calixto_admin    | calixto123  |
+
+
+# 4. Customization

@@ -17,16 +17,15 @@ cd Debian-Test
 ```
 
 
+# 2. SD Card Setup
 
->Follow the below link for SD Card setup
-
-
-
-# 2. Create SD Card Steps
+>Go to below link for SD Card setup. Follow step 1 and step 1.1. Afterwards, continue here
 
 
+[meta-calixto-nxp](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
 
-## 1. Preparing the SD Card
+
+<!-- ## 1. Preparing the SD Card
 
 Insert the SD Card in your Linux host machine.  
 
@@ -87,7 +86,7 @@ p 	        - [To check the partitions.]
 
 w 	        - [This writes the partition table to the media and fdisk exits.]
 ```
-
+-->
 
 >For keeping DTB and Kernel image we need a fat partition Format partition 1 on the card as VFAT with this command:
 

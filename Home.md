@@ -110,7 +110,7 @@ After creating the partitions, remove the SD card from your computer and reinser
 
 
   
-## **1.1 Copying the Kernel image and DTB file**
+# **3. Copying the Kernel image and DTB file**
 
 
 
@@ -136,7 +136,7 @@ sudo umount /media/user/boot
 ```
 
 
-## **1.2 Copying the root file system (rootfs)**
+# **4. Copying the root file system (rootfs)**
 
 
 >[!important]
@@ -177,8 +177,7 @@ Copying the file system takes several minutes depending on the size of your root
 
 
 
-
-## **1.3 Copying a bootloader image**
+# **5. Copying a bootloader image**
 >Execute the following command to copy the U-Boot image to the SD/MMC card.
 
 >Go to previously created directory _calixto_workdir_ .
@@ -198,7 +197,7 @@ cd Debian-Test/{Target-Image}
 
 
 
-# 3. Board power up and Booting
+# 6. Board power up and Booting
 >**Insert SD card on SD card connector and connect 12V DC power supply to J1 connector**
 
 >Use serial converter
@@ -217,7 +216,7 @@ Login Details - Serial
 | Stop bits   | 1 |
 
 
-# 4. Customizing the OS
+# 7. Customizing the OS
 >Modify the Linux kernel by following the instructions in the Linux wiki
 
 

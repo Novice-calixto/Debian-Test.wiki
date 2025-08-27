@@ -206,23 +206,39 @@ Login Details
 
 
 # 4. Customizing the OS
+>Modify the Linux kernel by following the instructions in the Linux wiki
+
+LINK
+
 
 >Copy the Kernel image to SD Card
 ```bash
-cp calixto_workdir/Desbian-Test/arch/arm/boot/Image /media/${USER}/rootfs/boot
+cp calixto_workdir/calixto-nxp-linux/arch/arm64/boot/Image /media/${USER}/boot/
 ```
 >Copy the appropriate dtb file to SD Card
 
 ```bash
-cp calixto_workdir/calixto-nxp-linux/arch/arm/boot/dts/{KERNL-SRC-DTB} /media/${USER}/rootfs/boot/{TARGET-DTB}
+cp calixto_workdir/calixto-nxp-linux/arch/arm64/boot/dts/freescale/{KERNL-SRC-DTB} /media/${USER}/boot/{TARGET-DTB}
 ```
 | KERNL-SRC-DTB | TARGET-DTB |
 |----------|----------|
-| IMX93 VERSA-SOM, 1GB RAM    | imx93-calixto-versa.dtb  |
-| IMX93 VERSA-SOM, 2GB RAM    | imx93-calixto-versa.dtb  |
+| imx93-calixto-versa_1GB_NPU.dtb    | imx93-calixto-versa.dtb  |
+| imx93-calixto-versa_2GB_NPU.dtb    | imx93-calixto-versa.dtb  |
+| imx93-calixto-versa_512MB.dtb    | imx93-calixto-versa.dtb  |
+| imx93-calixto-versa_256MB.dtb    | imx93-calixto-versa.dtb  |
 
 
 >Install Kernel modules
 ```bash
 $ make modules_install INSTALL_MOD_PATH=/media/{USER}/rootfs             #USER -- user name of the host machine
+```
+
+```bash
+sync
+```
+```bash
+umount /media/{USER}/boot
+```
+```bash
+umount /media/{USER}/rootfs
 ```

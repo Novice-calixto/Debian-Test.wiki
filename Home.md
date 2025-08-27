@@ -19,7 +19,8 @@ cd Debian-Test
 
 # 2. SD Card Setup
 
->Go to below link for SD Card setup. Follow step 1 and step 1.1. Afterwards, continue here
+>[!important]
+Go to below link for SD Card setup. Follow step 1 and step 1.1. Afterwards, continue here
 
 
 [meta-calixto-nxp](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
@@ -184,12 +185,14 @@ Copying the file system takes several minutes depending on the size of your root
 ```bash
 cd Debian-Test/{Target-Image}
 ```
+<!--
 >[!Note]
 >For U-Boot, the target images may have different bootloader names.  
 > Always check the exact bootloader file name for your target image and use that name in the bootloader command.
+-->
 
 ```bash
- sudo dd if=imx-boot-imx93-calixto-versa_1gb-sd.bin-flash_singleboot of=/dev/sdx bs=1k seek=32 conv=fsync
+ sudo dd if=board.bin of=/dev/sdx bs=1k seek=32 conv=fsync
 ```
 
 
@@ -198,10 +201,20 @@ cd Debian-Test/{Target-Image}
 # 3. Board power up and Booting
 >**Insert SD card on SD card connector and connect 12V DC power supply to J1 connector**
 
-Login Details 
+>Use serial converter
+
+Login Details - Serial
 | username | password |
 |----------|----------|
 | calixto_admin    | calixto123  |
+
+
+| Parameter | Value |
+|----------|----------|
+| Baud rate   | 115200 |
+| Data bits   | 8 |
+| Parity   | None |
+| Stop bits   | 1 |
 
 
 # 4. Customizing the OS

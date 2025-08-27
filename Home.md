@@ -205,4 +205,24 @@ Login Details
 | calixto_admin    | calixto123  |
 
 
-# 4. Customization
+# 4. Customizing the OS
+
+>Copy the Kernel image to SD Card
+```bash
+cp calixto_workdir/Desbian-Test/arch/arm/boot/Image /media/${USER}/rootfs/boot
+```
+>Copy the appropriate dtb file to SD Card
+
+```bash
+cp calixto_workdir/calixto-nxp-linux/arch/arm/boot/dts/{KERNL-SRC-DTB} /media/${USER}/rootfs/boot/{TARGET-DTB}
+```
+| KERNL-SRC-DTB | TARGET-DTB |
+|----------|----------|
+| IMX93 VERSA-SOM, 1GB RAM    | imx93-calixto-versa.dtb  |
+| IMX93 VERSA-SOM, 2GB RAM    | imx93-calixto-versa.dtb  |
+
+
+>Install Kernel modules
+```bash
+$ make modules_install INSTALL_MOD_PATH=/media/{USER}/rootfs             #USER -- user name of the host machine
+```

@@ -1,5 +1,5 @@
 
-# Host System Requirements
+# 1. Host System Requirements
 >Ensuring the git installed in host machine
 ```bash
 sudo apt-get install git
@@ -23,3 +23,4 @@ cd Debian-Test
 
 [Next: 1. Create SD Card Steps](./1.-Create-SD-Card-Steps)
 
+# 2. Create SD Card Steps

@@ -208,7 +208,8 @@ Login Details
 # 4. Customizing the OS
 >Modify the Linux kernel by following the instructions in the Linux wiki
 
-LINK
+
+[calixto-nxp-linux](https://github.com/eaglelinuxplatform/calixto-nxp-linux/wiki)
 
 
 >Copy the Kernel image to SD Card

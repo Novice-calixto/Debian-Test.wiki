@@ -10,7 +10,7 @@ mkdir -p calixto_workdir && cd calixto_workdir
 ```
 >Clone Prebuild binaries from repository
 ```bash
-git clone https://github.com/https://github.com/Novice-calixto/Debian-Test.git
+git clone https://github.com/Novice-calixto/Debian-Test.git
 ```
 ```bash
 cd Debian-Test
